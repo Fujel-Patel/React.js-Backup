@@ -1,0 +1,17 @@
+--------------------------------> React Redux <-----------------------------------
+-Redux is js library 
+-React-Redux have a big store, Where the data is store and manage.
+-this store have a multiple slice.
+-store data if any event the (dispatch and action).
+-Action will call a reducer-function and the fuction update the slice of a redux store.
+-Read the form a store we will use (selector) and show the data from the slice.
+
+# Redux Tool-kit
+ -install @reduxjs/toolkit and react-redux
+ -Build our store
+ -Connect our store to our app 
+ -slice
+ -dispatch
+ -selector
+
+ -redux use (immer library) to find difference between original state and mutated state and gives you back a new copy of the state which is immutable

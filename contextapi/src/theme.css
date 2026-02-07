@@ -1,0 +1,76 @@
+/* CSS Variables for Light and Dark Themes */
+:root {
+  /* Light Theme Colors */
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #ffffff;
+  --card-border: #e0e0e0;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  --toggle-bg: #f0f0f0;
+  --toggle-border: #ccc;
+}
+
+/* Dark Theme Colors */
+[data-theme="dark"] {
+  --bg-color: #1a1a1a;
+  --text-color: #e0e0e0;
+  --card-bg: #2d2d2d;
+  --card-border: #404040;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --toggle-bg: #404040;
+  --toggle-border: #666;
+}
+
+/* Global Styles */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Theme Toggle Styles */
+.theme-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  background: var(--toggle-bg);
+  border: 1px solid var(--toggle-border);
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-checkbox {
+  margin-right: 0.5rem;
+}
+
+.theme-toggle-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* App Container */
+.app-container {
+  min-height: 100vh;
+  padding: 2rem;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+/* Card Styles for Dark Mode */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 2px 8px var(--shadow-color);
+  transition: all 0.3s ease;
+}
+
+.card-title {
+  color: var(--text-color);
+}
+
+.card-desc {
+  color: var(--text-color);
+  opacity: 0.8;
+}

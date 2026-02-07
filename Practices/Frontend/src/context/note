@@ -1,0 +1,12 @@
+first create context
+define initialstate if needed
+define fuctions for manage state
+export provider for provide value to children
+    -inside provider wrap children in is Context.Provider 
+    -pass value {{state}} through provider 
+wrap up context inside useContext and pass through hook(useCart)\
+
+simple word 
+    export create context
+    export const provider
+    export as hooks show easily use it.

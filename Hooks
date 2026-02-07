@@ -1,0 +1,12 @@
+ ------------------> Hooks <-----------------
+hooks are a function in react
+hooks can be only called inside react function components
+Hooks can only be called at the top level of a component.
+
+--------> State <-----
+state refers to an object that store the components dynamic data
+
+-Hooks
+-Noramal JavaScript utility function
+  -useState()
+  -useEffect()
